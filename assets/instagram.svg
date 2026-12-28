@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="145" height="20" viewBox="0 0 145 20" role="img" aria-label="Instagram: damhxun">
-<linearGradient id="ig" gradientUnits="userSpaceOnUse" x1="87" y1="20" x2="145" y2="0"><stop offset="0" stop-color="#feda75"/><stop offset="0.25" stop-color="#fa7e1e"/><stop offset="0.5" stop-color="#d62976"/><stop offset="0.75" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient>
+<radialGradient id="ig" gradientUnits="userSpaceOnUse" cx="104.4" cy="21.4" r="45.9"><stop offset="0" stop-color="#fdf497"/><stop offset="0.05" stop-color="#fdf497"/><stop offset="0.45" stop-color="#fd5949"/><stop offset="0.6" stop-color="#d6249f"/><stop offset="0.9" stop-color="#285aeb"/></radialGradient>
 <linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
 <clipPath id="r"><rect width="145" height="20" rx="3"/></clipPath>
 <g clip-path="url(#r)"><rect width="87" height="20" fill="#29292d"/><rect x="87" width="58" height="20" fill="url(#ig)"/><rect width="145" height="20" fill="url(#s)"/></g>

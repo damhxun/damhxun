@@ -17,13 +17,15 @@
   <img src="./assets/tags.svg" width="100%" alt="#Web #Backend #Learning #Blog #Student #Meow" />
 </picture>
 
-<img src="https://img.shields.io/badge/Discord%20Bot%20Developer-%EC%A7%80%ED%9B%88%EB%B4%87-5865F2?logo=discord&logoColor=white&labelColor=29292d" alt="Discord Bot Developer: 지훈봇" />
+<a href="https://jihoonbot.kr/"><img src="https://img.shields.io/badge/Discord%20Bot%20Developer-%EC%A7%80%ED%9B%88%EB%B4%87-5865F2?logo=discord&logoColor=white&labelColor=29292d" alt="Discord Bot Developer: 지훈봇" /></a>
+<a href="https://jihoonbot.kr/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjihoonbot.kr%2Fapi%2Fstats&query=%24.guilds&label=%EC%84%9C%EB%B2%84&suffix=%EA%B0%9C&color=5865F2&labelColor=29292d" alt="지훈봇 서버 수" /></a>
+<a href="https://jihoonbot.kr/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fjihoonbot.kr%2Fapi%2Fstats&query=%24.members&label=%EC%82%AC%EC%9A%A9%EC%9E%90&suffix=%EB%AA%85&color=5865F2&labelColor=29292d" alt="지훈봇 사용자 수" /></a>
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
 ### Tools I use
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg" />
-  <img src="./assets/tools.svg" width="100%" alt="JavaScript, TypeScript, SQL, MongoDB, GitHub, Figma, VS Code, Xcode, Claude, Cloudflare, ChatGPT" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg?v=2" />
+  <img src="./assets/tools.svg?v=2" width="100%" alt="JavaScript, TypeScript, SQL, MongoDB, GitHub, Figma, VS Code, Xcode, Claude, Cloudflare, ChatGPT" />
 </picture>

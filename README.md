@@ -1,4 +1,17 @@
-<img src="./assets/header.svg" width="100%" alt="김담현, 학생 개발자" />
+<img src="./assets/header-wave.svg" width="100%" alt="" />
+
+<div align="center">
+
+## Hi, there 👋
+
+### 김담현
+
+I'm a developer who builds better experiences.<br />
+I care about removing the friction people run into when they use a service,<br />
+and about creating an environment where developers can work more comfortably and efficiently.<br />
+My goal is to improve both user experience (UX) and developer experience (DX).
+
+</div>
 
 <p align="center">
   <a href="https://damhxun.me/"><img src="https://img.shields.io/badge/Portfolio-damhxun.me-5aa2ff?logo=googlechrome&logoColor=white&labelColor=29292d" alt="Portfolio" /></a>
@@ -31,3 +44,5 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg?v=2" />
   <img src="./assets/tools.svg?v=2" width="100%" alt="JavaScript, TypeScript, SQL, MongoDB, GitHub, Figma, VS Code, Xcode, Claude, Cloudflare, ChatGPT" />
 </picture>
+
+<img src="./assets/footer-waves.svg" width="100%" alt="" />

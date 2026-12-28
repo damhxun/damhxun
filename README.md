@@ -15,6 +15,6 @@
 
 ### Tools I use
 
-JavaScript · TypeScript · SQL · MongoDB · GitHub · Figma · VS Code · Xcode · Claude · Cloudflare · ChatGPT
+<img src="./assets/tools.svg" width="100%" alt="JavaScript, TypeScript, SQL, MongoDB, GitHub, Figma, VS Code, Xcode, Claude, Cloudflare, ChatGPT" />
 
 <img src="./assets/footer-waves.svg" width="100%" alt="" />

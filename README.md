@@ -15,6 +15,7 @@
 
 ### Tools I use
 
-<img src="./assets/tools.svg" width="100%" alt="JavaScript, TypeScript, SQL, MongoDB, GitHub, Figma, VS Code, Xcode, Claude, Cloudflare, ChatGPT" />
-
-<img src="./assets/footer-waves.svg" width="100%" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tools-dark.svg" />
+  <img src="./assets/tools.svg" width="100%" alt="JavaScript, TypeScript, SQL, MongoDB, GitHub, Figma, VS Code, Xcode, Claude, Cloudflare, ChatGPT" />
+</picture>

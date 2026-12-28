@@ -7,9 +7,9 @@
 ### 김담현
 
 I'm a developer who builds better experiences.<br />
-I care about removing the friction people run into when they use a service,<br />
-and about creating an environment where developers can work more comfortably and efficiently.<br />
-My goal is to improve both user experience (UX) and developer experience (DX).
+I want to remove the friction users face,<br />
+and help developers work more easily and efficiently.<br />
+My goal is to improve both UX and DX.
 
 </div>
 
